@@ -506,6 +506,29 @@
     footer a { color: var(--muted); text-decoration: none; }
     footer a:hover { color: var(--text); }
 
+    /* ── Entrance animation ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-eyebrow {
+      opacity: 0;
+      animation: fadeUp 0.6s 0.15s ease both;
+    }
+    .hero-korean {
+      opacity: 0;
+      animation: fadeUp 0.8s 0.3s ease both;
+    }
+    .hero-title {
+      opacity: 0;
+      animation: fadeUp 0.8s 0.45s ease both;
+    }
+    .hero-desc {
+      opacity: 0;
+      animation: fadeUp 0.8s 0.6s ease both;
+    }
+
     /* ── Reveal animation ── */
     .reveal {
       opacity: 0;
